@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            function removeEgg(foods)
+            {
+                let foods2 = foods.slice();
+                foods2.reverse();
+                let array = [];
+                let count = 0;
+                
+                for(let i = 0; i < foods2.length; i++)
+                {
+
+                    if(count < 2)
+                    {
+                        if(foods2[i] === 'egg')
+                        {
+                            count++;
+                            continue;
+                        }
+                    }
+                    array.push(foods2[i]);
+                }
+                console.log(array.reverse());
+                console.log(foods);
+            }
+
+            removeEgg(['egg', 'apple', 'egg', 'egg', 'ham']);
+        </script>
+    </body>
+</html>

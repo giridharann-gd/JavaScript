@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <button onclick="selection('heads');">
+            heads
+        </button>
+        <button onclick="selection('tails');">
+            tails
+        </button>
+        <p class="display"> </p>
+        <script>
+            function selection(choice)
+            {
+                if(choice === 'heads')
+                {
+                    document.querySelector('.display').
+                        innerHTML = 'You chose: heads'
+                }
+                else
+                {
+                     document.querySelector('.display').
+                        innerHTML = 'You chose: tails'
+                }
+            }
+        </script>
+    </body>
+</html>

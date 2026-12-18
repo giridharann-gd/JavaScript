@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Calculator
+        </title>
+        <p>Calculator</p>
+    </head>
+    <body>
+        <button onclick="updateCalculation(1)">
+            1
+        </button>
+        <button onclick="updateCalculation(2)">
+            2
+        </button>
+        <button onclick="updateCalculation(3)">
+            3
+        </button>
+        <button onclick="updateCalculation('+')">
+            +
+        </button>
+        <p></p>
+        <button onclick="updateCalculation(4)">
+            4
+        </button>
+        <button onclick="updateCalculation(5)">
+            5
+        </button>
+        <button onclick="updateCalculation(6)">
+            6
+        </button>
+        <button onclick="updateCalculation('-')">
+            -
+        </button>
+        <p></p>
+        <button onclick="updateCalculation(7)">
+            7
+        </button>
+        <button onclick="updateCalculation(8)">
+            8
+        </button>
+        <button onclick="updateCalculation(9)">
+            9
+        </button>
+        <button onclick="updateCalculation('*')">
+            *
+        </button>
+        <p></p>
+        <button onclick="updateCalculation(0)">
+            0
+        </button>
+        <button onclick="updateCalculation('.')">
+            .
+        </button>
+        
+        <button onclick="updateCalculation('/')">
+            /
+        </button>
+        <button onclick="updateCalculation('=')">
+            =
+        </button>
+        <p></p>
+        <button onclick="updateCalculation()">
+            Clear
+        </button>
+        <script>
+            let calculation ='';
+
+            function updateCalculation(int)
+            {
+                if((int === '+') || (int === '-') || (int === '*') || (int === '/'))
+                {
+                    calculation =calculation + int; 
+                    console.log(`${calculation}`);               
+                }
+                else if(typeof(int) === 'number')
+                {
+                    calculation += int; 
+                    console.log(`${calculation}`);
+                }
+                else if(int === '=')
+                {
+                    calculation = eval(calculation); 
+                    console.log(`${calculation}`)
+                }
+                else
+                {
+                    calculation = '' ;
+                    console.log('Cleared')
+                }
+            }
+        </script>
+    </body>
+</html>

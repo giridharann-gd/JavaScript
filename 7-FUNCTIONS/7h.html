@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            convertLenght(5 , 'miles' , 'km');
+            convertLenght(5 , 'miles' , 'ft');
+            convertLenght(5 , 'km' , 'ft');
+
+            function convertLenght(lenght , from , to)
+            {
+                if(from === 'miles' && to === 'km')
+                {
+                    let result = lenght * 1.6;
+                    console.log(`${result} km`);
+                }
+                else if(from === 'km' && to === 'miles')
+                {
+                    result = lenght/1.6;
+                    console.log(`${result} miles`);
+                }
+                else if(from === 'miles' && to === 'ft')
+                {
+                    result = lenght * 5280;
+                    console.log(`${result} ft`);
+                }
+                else if(from === 'ft' && to === 'miles')
+                {
+                    result = lenght/5280;
+                    Console.log(`${result} miles`);
+                }
+                else if(from === 'km' && to === 'ft')
+                {
+                    result = lenght * 3281;
+                    console.log(`${result} ft`);
+                }
+                else if(from === 'ft' && to ==='km')
+                {
+                    result = lenght/3281;
+                    console.log(`${result} km`);
+                }
+                else if(from === to && (from === 'km' || from === 'miles' || from === 'ft'))
+                {
+                    console.log(`${lenght} ${from}`);
+                }
+            }
+        </script>
+    </body>
+</html>

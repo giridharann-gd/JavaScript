@@ -1,0 +1,23 @@
+.request
+{
+    background-color: black;
+    color: white;
+    border: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px 25px;
+    border-radius: 5px;
+    margin: 20px;
+}
+
+.later
+{
+    margin-left: 10px;
+    margin-top: 20px;
+    background-color: rgb(230 , 230 , 230);
+    border: none;
+    padding: 10px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+}

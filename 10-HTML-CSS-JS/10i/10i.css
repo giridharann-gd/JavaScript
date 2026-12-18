@@ -1,0 +1,51 @@
+html
+{
+    background-color: black;
+    color: white;
+}
+
+.numbers
+{
+    width: 60px;
+    height: 58px;
+    margin: 1px;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    background-color: #333333;
+    cursor: pointer;
+    color: white;
+}
+
+.clear
+{
+    width: 60px;
+    height: 58px;
+    margin: 3px;
+    border: none;
+    border-radius: 50%;
+    font-size: 17px;
+    background-color: #333333;
+    cursor: pointer;
+    color: white;
+}
+
+.math {
+    width: 60px;
+    height: 58px;
+    margin: 1px;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    background-color: #fe9e14;
+    cursor: pointer;
+    color: white;
+}
+
+.js-display
+{
+    font-size: 40px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: Arial;
+}

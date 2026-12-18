@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <script>
+            const product1 = {
+                name: 'shirt',
+                price: 600
+            };
+
+            const product2 = {
+                name: 'pant',
+                price: 800
+            };
+
+            function comparePrice(product1 , product2)
+            {
+                if(product1.price < product2.price)
+                {
+                    return product1;
+                }
+                else if(product2.price < product1.price)
+                {
+                    return product2;
+                }
+                else
+                {
+                    return 'Equal price';
+                }
+            }
+
+            console.log(comparePrice(product1 , product2));
+        </script> 
+    </body>
+</html>   

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <p>We're trying to guess the result</p>
+        <button onclick="playGame('heads')">
+            heads
+        </button>
+        <button onclick="playGame('tails')">
+            tails
+        </button>
+
+        <script>
+            const score = {
+                wins: 0,
+                losses: 0
+            };
+            function playGame(guess)
+            {
+                let result = Math.random() < 0.5 ? 'heads' : 'tails';
+                if(guess === result)
+                {
+                    score.wins += 1;
+                    console.log('You win!.');
+                    console.log(`wins: ${score.wins}.losses: ${score.losses}`);
+                }
+                else
+                {
+                    score.losses += 1;
+                    console.log('You lose!');
+                    console.log(`wins: ${score.wins}.losses: ${score.losses}`);
+                }
+            }
+        </script>
+    </body>
+</html>

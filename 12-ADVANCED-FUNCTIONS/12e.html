@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <button class="js-button" onclick="display();">
+            Add to cart
+        </button>
+        <p class="js-display"> </p>
+        <script>
+
+            function display()
+            {
+                document.querySelector('.js-display').
+                    innerHTML = 'Added';
+                setTimeout(function()
+                {
+                    document.querySelector('.js-display')
+                        .innerHTML = '';
+                },2000);
+            }
+        </script>
+    </body>
+</html>

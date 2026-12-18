@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            let add;
+            add = function add()
+                {
+                    console.log(2 + 3)
+                };
+
+            function runTwice(fun)
+            {
+                fun();
+                fun();
+            }
+
+            runTwice(add);
+            
+            function add1()
+            {
+                console.log('12b');
+            }
+
+            runTwice(add1);
+        </script>
+    </body>
+</html>

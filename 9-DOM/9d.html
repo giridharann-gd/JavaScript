@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <input placeholder="Enter you name" class="js-name-input";>
+        <button onclick="displayName()";>
+            Submit
+        </button>
+        <p class="display-text"></p>
+        <script>
+
+            function displayName()
+            {
+                const inputElement = document.querySelector('.js-name-input');
+
+                let text = String(inputElement.value);
+
+                document.querySelector('.display-text').
+                    innerHTML = `Your name is: ${text}`;
+            }
+        </script>
+    </body>
+</html>

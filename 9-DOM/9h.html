@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <input placeholder="Type Something"; type="text" onkeyup="liveDisplay(event);">
+        <p class="js-display"></p>
+        <script>
+            function liveDisplay(event)
+            {
+                
+                document.querySelector('.js-display').
+                    innerHTML = event.target.value;
+            }
+        </script>
+    </body>
+</html>

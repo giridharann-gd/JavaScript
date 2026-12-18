@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            const array = ['green', 'red', 'blue', 'red'];
+
+            function searchValue(array , word)
+            {
+                for(let i = 0; i < array.length; i++)
+                {
+                    if(array[i] === word)
+                    {
+                        return console.log(i);
+                    }
+                }
+                console.log(-1);
+            }
+            searchValue(array , 'red');
+            searchValue(array , 'yellow');
+        </script>
+    </body>
+</html>

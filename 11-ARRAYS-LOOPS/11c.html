@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            function arraySwap(array)
+            {
+                const arraySwap = [];
+                
+                for(let i = array.length - 1; i >= 0; i--)
+                {
+                    arraySwap.push(array[i]);
+                }
+                console.log(arraySwap);
+            }
+
+            const num = [1, 20, 22, 24, 5];
+            arraySwap(num);
+
+            const text = ['hi', 'hello', 'good'];
+            arraySwap(text);
+        </script>
+    </body>
+</html>

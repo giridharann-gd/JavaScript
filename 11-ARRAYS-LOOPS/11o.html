@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            const array = ['hello', 'world', 'search', 'good'];
+            const array1 = ['not', 'found'];
+
+            function searchValue(array)
+            {
+                for(let i = 0; i < array.length; i++)
+                {
+                    if(array[i] === 'search')
+                    {
+                        return console.log(i);
+                    }
+                }
+                console.log(-1);
+            }
+            searchValue(array);
+            searchValue(array1);
+        </script>
+    </body>
+</html>

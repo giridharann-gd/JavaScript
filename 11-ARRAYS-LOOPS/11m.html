@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+           function minMax(nums)
+            {
+                
+                let min = nums[0];
+                let max = nums[0];
+
+                if(nums.length === 0)
+                {
+                    console.log(`min:null, max:null`);
+                    return;
+                }
+
+                for(let i = 1; i < nums.length; i++)
+                {
+                    if(nums[i] < min)
+                    {
+                        min = nums[i];
+                    }
+
+                    if(nums[i] > max)
+                    {
+                        max = nums[i];
+                    }
+                }
+
+                console.log(`min:${min}, max:${max}`);
+            }
+
+            const num1 = [];
+            minMax(num1);
+
+            const num2 = [10];
+            minMax(num2);
+        </script>
+    </body>
+</html>

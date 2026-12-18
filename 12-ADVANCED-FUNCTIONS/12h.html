@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            App
+        </title>
+    </head>
+    <body>
+        <button onclick="change('Add');">
+            Add
+        </button>
+        <button onclick="change('Remove');">
+            Remove
+        </button>
+        <script>
+            let message = 2;
+            function change(param)
+            {
+                if(param === 'Add')
+                {
+                    message++;
+                }
+                else
+                {
+                    message--;
+                }
+            }
+            setInterval(function ()
+            {
+                if(document.title === 'App')
+                {
+                    document.title = `${message} New messages`;
+                }
+                else
+                {
+                    document.title = 'App';
+                }
+            }, 1000);
+        </script>
+    </body>
+</html>

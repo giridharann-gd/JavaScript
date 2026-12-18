@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <script>
+            const product1 = {
+                name: 'shirt',
+                price: 600
+            };
+
+            const product2 = {
+                name: 'pant',
+                price: 800
+            };
+
+            function isSameProduct(product1 , product2)
+            {
+                if(product1.name === product2.name)
+                {
+                    if(product1.price === product2.price)
+                    {
+                        return true;
+                    }
+                    else
+                    {
+                        return false;
+                    }
+                }
+                else
+                {
+                    return false;
+                }
+            }
+
+            console.log(isSameProduct(product1 , product2));
+        </script> 
+    </body>
+</html>   

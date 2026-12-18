@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <button class="js-button" onclick="changeButton();">
+            Start
+        </button>
+        <script>
+            function changeButton()
+            {
+                document.querySelector('.js-button').
+                    innerHTML = 'Loading...';
+                setTimeout(function()
+                {
+                    document.querySelector('.js-button').
+                        innerHTML = 'Finished!';
+                },1000);
+            }
+            
+        </script>
+    </body>
+</html>

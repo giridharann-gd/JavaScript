@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            const array = ['green', 'red', 'blue', 'red'];
+
+            function findIndex(array , word)
+            {
+                for(let i = 0; i < array.length; i++)
+                {
+                    if(array[i] === word)
+                    {
+                        return console.log(i);
+                    }
+                }
+                console.log(-1);
+            }
+            findIndex(array , 'red');
+            findIndex(array , 'yellow');
+
+            function unique(array)
+            {
+                let uniqueArray = [];
+                for(let i = 0; i < array.length; i++)
+                {
+                    if(uniqueArray.includes(array[i]))
+                    {
+                        continue;
+                    }
+                    else
+                    {
+                        uniqueArray.push(array[i]);
+                    }
+                }
+                console.log(uniqueArray);
+            }
+
+            unique(['green', 'red', 'blue', 'red']);
+            unique(['red', 'green', 'green', 'red']);
+        </script>
+    </body>
+</html>
