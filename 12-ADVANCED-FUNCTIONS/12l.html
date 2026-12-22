@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            function countPositive(nums)
+            {
+                let count = 0;
+                nums.forEach((value) => {
+                    if(value >= 0)
+                    {
+                        count++
+                    }
+                });
+                console.log(count);
+            }
+
+            let nums1 = [1, -3, 5];
+            let nums2 = [-2, 3, -5, 7, 10];
+
+            countPositive(nums1);
+            countPositive(nums2);
+        </script>
+    </body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            function removeEgg(foods)
+            {
+                let count = 0;
+
+                console.log(foods.filter(value => {
+                    if(value === 'egg' && count < 2)
+                    {
+                        count++;
+                        return false;
+                    }
+                    return true;
+                }));
+            }
+
+            removeEgg(['egg', 'apple', 'egg', 'egg', 'ham']);
+        </script>
+    </body>
+</html>
