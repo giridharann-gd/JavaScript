@@ -1,6 +1,8 @@
-import {cart , removeFromCart} from '../data/cart.js';
+import {cart , removeFromCart, calculateCartQuantity} from '../data/cart.js';
 import {products} from '../data/products.js'
 import { formatCurrency } from './utils/money.js';
+
+calculateCartQuantity('js-checkout-items');
 
 let cartSummaryHTML = ''
 
@@ -107,6 +109,8 @@ document.querySelectorAll('.js-delete-link')
            const container = document.querySelector(`.js-cart-item-container-${productId}`)
 
            container.remove();
+
+           calculateCartQuantity('js-checkout-items');
         });
     });
 })

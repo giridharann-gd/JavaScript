@@ -1,4 +1,4 @@
-import {cart, addToCart} from '../data/cart.js';
+import {cart, addToCart, calculateCartQuantity} from '../data/cart.js';
 import {products} from '../data/products.js';
 import { formatCurrency } from './utils/money.js';
 
@@ -59,22 +59,9 @@ products.forEach( (product) => {
 document.querySelector('.js-product-grid')
     .innerHTML = productsHTML;
 
-function updateCartQuantity()
-{
-
-    let cartQuantity = 0;
-
-    cart.forEach((cartItem) => {
-        cartQuantity += cartItem.quantity;
-    });
-
-    document.querySelector('.js-cart-quantity')
-        .innerHTML = cartQuantity;
-}
-
 // Show the current cart count as soon as the page loads,
 // because the cart is saved in localStorage.
-updateCartQuantity();
+calculateCartQuantity('js-cart-quantity');
 
 document.querySelectorAll('.js-add-to-cart')
     .forEach( (button) => {
@@ -88,7 +75,7 @@ document.querySelectorAll('.js-add-to-cart')
             const numQuantity = Number(document.querySelector(`.js-quantity-selector-${productId}`).value);
 
             addToCart(productId , numQuantity);
-            updateCartQuantity();
+            calculateCartQuantity('js-cart-quantity');
 
             const addedMessage = button.closest('.product-container')
                 .querySelector('.added-to-cart');

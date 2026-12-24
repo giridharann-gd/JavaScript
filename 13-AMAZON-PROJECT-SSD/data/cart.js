@@ -55,3 +55,39 @@ export function removeFromCart(productId)
 
     saveToStorage();
 }
+
+export function calculateCartQuantity(param)
+{
+    let cartQuantity = 0;
+
+    cart.forEach((cartItem) => {
+        cartQuantity += cartItem.quantity;
+    });
+
+    if(param === 'js-cart-quantity')
+    {
+        if(cartQuantity === 0)
+        {
+            document.querySelector(`.${param}`)
+            .innerHTML = '';
+        }
+        else
+        {
+            document.querySelector(`.${param}`)
+            .innerHTML = cartQuantity;
+        }
+    }
+    else
+    {
+        if(cartQuantity === 0)
+        {
+            document.querySelector(`.${param}`)
+            .innerHTML = '';
+        }
+        else
+        {
+            document.querySelector(`.${param}`)
+            .innerHTML = `${cartQuantity} items`;
+        }
+    }
+}
