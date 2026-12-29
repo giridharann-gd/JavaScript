@@ -91,3 +91,13 @@ export function calculateCartQuantity(param)
         }
     }
 }
+
+export function updateCartQuantity(productId, newQuantity) {
+    const matchingItem = cart.find((item) => {
+        return item.productId === productId;
+    });
+
+    matchingItem.quantity = newQuantity;
+
+    saveToStorage();
+}
