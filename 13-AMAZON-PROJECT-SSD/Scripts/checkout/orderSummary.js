@@ -1,8 +1,8 @@
 import {cart , removeFromCart, calculateCartQuantity, updateCartQuantity, updateDeliveryOption} from '../../data/cart.js';
-import {products} from '../../data/products.js'
+import {products, getProduct} from '../../data/products.js'
 import formatCurrency from '../utils/money.js';
 import dayjs from 'https://unpkg.com/supersimpledev@8.5.0/dayjs/esm/index.js'
-import {deliveryOptions} from '../../data/deliveryOptions.js'
+import {deliveryOptions, getDeliveryOption} from '../../data/deliveryOptions.js'
 
 
 
@@ -20,18 +20,12 @@ export function renderOrderSummary()
 
   cart.forEach((cartItem) => {
       const productId = cartItem.productId;
+
+      const matchingProduct = getProduct(productId);
   
-      let matchingProduct;
+      const deliveryOptionId = cartItem.deliveryOptionId;
 
-      products.forEach((product) => {
-          if(product.id === productId){
-              matchingProduct = product;
-          }
-      });
-
-      const deliveryOptionId = cartItem.deliveryOptionId ?? cartItem.deliveryOption ?? '1';
-      const deliveryOption = deliveryOptions.find((option) => option.id === deliveryOptionId)
-        ?? deliveryOptions[0];
+      let deliveryOption = getDeliveryOption(deliveryOptionId);
 
       const deliveryDate = dayjs().add(deliveryOption.deliveryDays, 'days');
       const dateString = deliveryDate.format('dddd, MMMM, D');
@@ -173,6 +167,7 @@ export function renderOrderSummary()
           .classList.add('js-none');
 
         container.querySelector('.quantity-input').classList.add('js-none');
+        renderOrderSummary();
 
 
         });
