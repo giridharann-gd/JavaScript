@@ -3,6 +3,7 @@ import { getProduct } from '../../data/products.js';
 import { getDeliveryOption } from '../../data/deliveryOptions.js';
 import {formatCurrency} from '../utils/money.js';
 
+
 export function renderpaymentSummary()
 {
     let productPriceCents = 0;
@@ -66,5 +67,5 @@ export function renderpaymentSummary()
         </button>
     `;
 
-    document.querySelector('.js-payment-summary').innerHTML = paymentSummaryHTML;
+    document.querySelector('.js-payment-summary').innerHTML = paymentSummaryHTML
 }
