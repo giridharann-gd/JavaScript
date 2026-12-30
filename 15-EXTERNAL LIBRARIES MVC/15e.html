@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head></head>
+  <body>
+    <script type="module">
+        import dayjs from 'https://unpkg.com/supersimpledev@8.5.0/dayjs/esm/index.js';
+
+        function isWeekend(date)
+        {
+            return date.day() === 0 || date.day() === 6;
+        }
+        const today = dayjs();
+        console.log(isWeekend(today));
+    </script>
+  </body>
+</html>

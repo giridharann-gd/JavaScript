@@ -164,6 +164,7 @@ export function renderOrderSummary()
 
         container.querySelector('.quantity-input').classList.add('js-none');
         renderOrderSummary();
+        renderpaymentSummary();
 
 
         });
