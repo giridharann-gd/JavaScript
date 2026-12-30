@@ -8,8 +8,10 @@ export function renderpaymentSummary()
 {
     let productPriceCents = 0;
     let shippingPriceCents = 0;
+    let cartQuantity = 0;
 
     cart.forEach((cartItem) => {
+        cartQuantity += cartItem.quantity;
         const product = getProduct(cartItem.productId);
         productPriceCents += product.priceCents * cartItem.quantity;
 
@@ -28,7 +30,7 @@ export function renderpaymentSummary()
         </div>
 
         <div class="payment-summary-row">
-        <div>Items (3):</div>
+        <div>Items (${cartQuantity}):</div>
         <div class="payment-summary-money">
         $${formatCurrency(productPriceCents)}
         </div>
